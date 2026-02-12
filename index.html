@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วิทยาลัยเทคโนโลยี - หน้าหลัก</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ส่วนหัวของเว็บเพจ -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>🎓 วิทยาลัยเทคโนโลยี</h1>
+                <p class="tagline">มุ่งสู่ความเป็นเลิศทางวิชาการและวิชาชีพ</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">หน้าหลัก</a></li>
+                    <li><a href="management.html">ผู้บริหาร</a></li>
+                    <li><a href="staff.html">บุคลากร</a></li>
+                    <li><a href="students.html">นักเรียน นักศึกษา</a></li>
+                    <li><a href="programs.html">สาขาวิชา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ส่วนเนื้อหา -->
+    <main>
+        <!-- แบนเนอร์หลัก -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="fade-in">ยินดีต้อนรับสู่วิทยาลัยเทคโนโลยี</h2>
+                <p class="fade-in-delay">สถาบันการศึกษาชั้นนำด้านเทคโนโลยีและวิชาชีพ</p>
+                <button class="cta-button" onclick="scrollToAbout()">เรียนรู้เพิ่มเติม</button>
+            </div>
+        </section>
+
+        <!-- เกี่ยวกับเรา -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2>เกี่ยวกับเรา</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="icon">📚</div>
+                        <h3>วิสัยทัศน์</h3>
+                        <p>เป็นสถาบันการศึกษาชั้นนำที่ผลิตบุคลากรคุณภาพ มีทักษะและความรู้ความสามารถในการแข่งขันระดับสากล</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="icon">🎯</div>
+                        <h3>พันธกิจ</h3>
+                        <p>พัฒนาการศึกษาด้านวิชาชีพและเทคโนโลยี ส่งเสริมการเรียนรู้ตลอดชีวิต และสร้างนวัตกรรมใหม่ๆ</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="icon">⭐</div>
+                        <h3>คุณภาพ</h3>
+                        <p>มาตรฐานการศึกษาระดับสากล อาจารย์ผู้เชี่ยวชาญ และสิ่งอำนวยความสะดวกที่ทันสมัย</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- สถิติ -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="1500">0</h3>
+                        <p>นักเรียน นักศึกษา</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="120">0</h3>
+                        <p>บุคลากร</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="15">0</h3>
+                        <p>สาขาวิชา</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="95">0</h3>
+                        <p>% การมีงานทำ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ข่าวสาร -->
+        <section class="news">
+            <div class="container">
+                <h2>ข่าวสารและกิจกรรม</h2>
+                <div class="news-grid">
+                    <div class="news-card">
+                        <div class="news-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span class="news-date">15 ก.พ. 2026</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>การแข่งขันทักษะวิชาชีพระดับชาติ</h3>
+                            <p>นักศึกษาของวิทยาลัยคว้ารางวัลชนะเลิศ 5 สาขาวิชา</p>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span class="news-date">10 ก.พ. 2026</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>เปิดรับสมัครนักศึกษาใหม่</h3>
+                            <p>เปิดรับสมัครนักศึกษาใหม่ ปีการศึกษา 2026</p>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span class="news-date">5 ก.พ. 2026</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>MOU กับภาคอุตสาหกรรม</h3>
+                            <p>ลงนามความร่วมมือกับบริษัทชั้นนำ เพื่อการฝึกงาน</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ส่วนท้ายของเว็บเพจ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>ติดต่อเรา</h3>
+                    <p>📍 123 ถนนเทคโนโลยี ตำบลศึกษา<br>
+                    อำเภอเมือง จังหวัดกรุงเทพฯ 10000</p>
+                    <p>📞 02-XXX-XXXX</p>
+                    <p>📧 info@techcollege.ac.th</p>
+                </div>
+                <div class="footer-section">
+                    <h3>เมนูหลัก</h3>
+                    <ul>
+                        <li><a href="index.html">หน้าหลัก</a></li>
+                        <li><a href="management.html">ผู้บริหาร</a></li>
+                        <li><a href="staff.html">บุคลากร</a></li>
+                        <li><a href="students.html">นักเรียน นักศึกษา</a></li>
+                        <li><a href="programs.html">สาขาวิชา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>ติดตามเรา</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                        <a href="#" class="social-icon">YouTube</a>
+                        <a href="#" class="social-icon">Line</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 วิทยาลัยเทคโนโลยี สงวนลิขสิทธิ์</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
