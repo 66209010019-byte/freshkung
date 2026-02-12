@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ข้อมูลบุคลากร - วิทยาลัยเทคโนโลยี</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ส่วนหัวของเว็บเพจ -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>🎓 วิทยาลัยเทคโนโลยี</h1>
+                <p class="tagline">มุ่งสู่ความเป็นเลิศทางวิชาการและวิชาชีพ</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">หน้าหลัก</a></li>
+                    <li><a href="management.html">ผู้บริหาร</a></li>
+                    <li><a href="staff.html" class="active">บุคลากร</a></li>
+                    <li><a href="students.html">นักเรียน นักศึกษา</a></li>
+                    <li><a href="programs.html">สาขาวิชา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ส่วนเนื้อหา -->
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>ข้อมูลบุคลากร</h1>
+                <p>คณะครูและบุคลากรของวิทยาลัยเทคโนโลยี</p>
+            </div>
+        </section>
+
+        <section class="staff-section">
+            <div class="container">
+                <!-- ตัวกรอง -->
+                <div class="filter-section">
+                    <label for="department-filter">เลือกแผนก: </label>
+                    <select id="department-filter" onchange="filterStaff()">
+                        <option value="all">ทุกแผนก</option>
+                        <option value="computer">คอมพิวเตอร์ธุรกิจ</option>
+                        <option value="mechanical">ช่างกลโรงงาน</option>
+                        <option value="electrical">ไฟฟ้ากำลัง</option>
+                        <option value="accounting">การบัญชี</option>
+                        <option value="marketing">การตลาด</option>
+                        <option value="automotive">ช่างยนต์</option>
+                        <option value="general">วิชาสามัญ</option>
+                    </select>
+                </div>
+
+                <!-- สถิติบุคลากร -->
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h3>120</h3>
+                        <p>บุคลากรทั้งหมด</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>85</h3>
+                        <p>ครูผู้สอน</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>35</h3>
+                        <p>เจ้าหน้าที่สนับสนุน</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>45</h3>
+                        <p>วุฒิปริญญาโทขึ้นไป</p>
+                    </div>
+                </div>
+
+                <!-- ครูผู้สอน - แผนกคอมพิวเตอร์ธุรกิจ -->
+                <h2 class="section-title">แผนกวิชาคอมพิวเตอร์ธุรกิจ</h2>
+                <div class="staff-grid" data-department="computer">
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍💻</div>
+                        <h3>อ. ธนา คอมพิวเตอร์</h3>
+                        <p class="position">หัวหน้าแผนก</p>
+                        <p class="education">ป.โท วิทยาการคอมพิวเตอร์</p>
+                        <p class="subject">วิชาที่สอน: โปรแกรมมิ่ง, ฐานข้อมูล</p>
+                        <p class="email">thana.c@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👩‍💻</div>
+                        <h3>อ. สุภาพร เว็บไซต์</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.โท เทคโนโลยีสารสนเทศ</p>
+                        <p class="subject">วิชาที่สอน: Web Development, Graphic Design</p>
+                        <p class="email">supaporn.w@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍🏫</div>
+                        <h3>อ. ประยุทธ เน็ตเวิร์ค</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี วิศวกรรมคอมพิวเตอร์</p>
+                        <p class="subject">วิชาที่สอน: Network, Security</p>
+                        <p class="email">prayut.n@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👩‍🏫</div>
+                        <h3>อ. วรรณา แอปพลิเคชัน</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.โท ระบบสารสนเทศ</p>
+                        <p class="subject">วิชาที่สอน: Mobile App, UX/UI Design</p>
+                        <p class="email">wanna.a@techcollege.ac.th</p>
+                    </div>
+                </div>
+
+                <!-- แผนกช่างกลโรงงาน -->
+                <h2 class="section-title">แผนกวิชาช่างกลโรงงาน</h2>
+                <div class="staff-grid" data-department="mechanical">
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍🔧</div>
+                        <h3>อ. สมศักดิ์ ช่างกล</h3>
+                        <p class="position">หัวหน้าแผนก</p>
+                        <p class="education">ป.โท วิศวกรรมเครื่องกล</p>
+                        <p class="subject">วิชาที่สอน: กลึง, ไส, กัด</p>
+                        <p class="email">somsak.c@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍🏫</div>
+                        <h3>อ. วิรัตน์ เชื่อม</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี วิศวกรรมอุตสาหการ</p>
+                        <p class="subject">วิชาที่สอน: งานเชื่อม, โลหะการ</p>
+                        <p class="email">wirat.c@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👩‍🔧</div>
+                        <h3>อ. จันทร์ฉาย เครื่องมือ</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี เทคโนโลยีการผลิต</p>
+                        <p class="subject">วิชาที่สอน: เครื่องมือกล, CAD/CAM</p>
+                        <p class="email">janchai.k@techcollege.ac.th</p>
+                    </div>
+                </div>
+
+                <!-- แผนกไฟฟ้ากำลัง -->
+                <h2 class="section-title">แผนกวิชาไฟฟ้ากำลัง</h2>
+                <div class="staff-grid" data-department="electrical">
+                    <div class="staff-card">
+                        <div class="avatar-circle">⚡</div>
+                        <h3>อ. วิทยา ไฟฟ้า</h3>
+                        <p class="position">หัวหน้าแผนก</p>
+                        <p class="education">ป.โท วิศวกรรมไฟฟ้า</p>
+                        <p class="subject">วิชาที่สอน: ไฟฟ้ากำลัง, มอเตอร์</p>
+                        <p class="email">witthaya.f@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍🔌</div>
+                        <h3>อ. สุรชัย อิเล็กทรอนิกส์</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี วิศวกรรมอิเล็กทรอนิกส์</p>
+                        <p class="subject">วิชาที่สอน: อิเล็กทรอนิกส์, PLC</p>
+                        <p class="email">surachai.e@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👩‍🔬</div>
+                        <h3>อ. พิมพ์ลักษณ์ ควบคุม</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.โท ระบบควบคุมอัตโนมัติ</p>
+                        <p class="subject">วิชาที่สอน: Automation, Robotics</p>
+                        <p class="email">pimlak.k@techcollege.ac.th</p>
+                    </div>
+                </div>
+
+                <!-- แผนกการบัญชี -->
+                <h2 class="section-title">แผนกวิชาการบัญชี</h2>
+                <div class="staff-grid" data-department="accounting">
+                    <div class="staff-card">
+                        <div class="avatar-circle">👩‍💼</div>
+                        <h3>อ. นันทนา บัญชี</h3>
+                        <p class="position">หัวหน้าแผนก</p>
+                        <p class="education">ป.โท บัญชี</p>
+                        <p class="subject">วิชาที่สอน: การบัญชี, ภาษีอากร</p>
+                        <p class="email">nantana.b@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍💼</div>
+                        <h3>อ. สมบูรณ์ การเงิน</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.โท การเงิน</p>
+                        <p class="subject">วิชาที่สอน: การเงินธุรกิจ, ต้นทุน</p>
+                        <p class="email">somboon.k@techcollege.ac.th</p>
+                    </div>
+                </div>
+
+                <!-- แผนกการตลาด -->
+                <h2 class="section-title">แผนกวิชาการตลาด</h2>
+                <div class="staff-grid" data-department="marketing">
+                    <div class="staff-card">
+                        <div class="avatar-circle">🏢</div>
+                        <h3>อ. พิมพ์ใจ การตลาด</h3>
+                        <p class="position">หัวหน้าแผนก</p>
+                        <p class="education">ป.โท การตลาด</p>
+                        <p class="subject">วิชาที่สอน: หลักการตลาด, Digital Marketing</p>
+                        <p class="email">pimjai.k@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">👨‍💻</div>
+                        <h3>อ. ธีรพงษ์ ดิจิทัล</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี นิเทศศาสตร์</p>
+                        <p class="subject">วิชาที่สอน: Social Media, Content Marketing</p>
+                        <p class="email">teerapong.d@techcollege.ac.th</p>
+                    </div>
+                </div>
+
+                <!-- แผนกช่างยนต์ -->
+                <h2 class="section-title">แผนกวิชาช่างยนต์</h2>
+                <div class="staff-grid" data-department="automotive">
+                    <div class="staff-card">
+                        <div class="avatar-circle">🚗</div>
+                        <h3>อ. ชัยยันต์ ยานยนต์</h3>
+                        <p class="position">หัวหน้าแผนก</p>
+                        <p class="education">ป.โท วิศวกรรมยานยนต์</p>
+                        <p class="subject">วิชาที่สอน: เครื่องยนต์, ระบบส่งกำลัง</p>
+                        <p class="email">chaiyan.y@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">🔧</div>
+                        <h3>อ. ประเสริฐ ช่วงล่าง</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี เทคโนโลยียานยนต์</p>
+                        <p class="subject">วิชาที่สอน: ช่วงล่าง, ระบบเบรก</p>
+                        <p class="email">prasert.c@techcollege.ac.th</p>
+                    </div>
+                </div>
+
+                <!-- วิชาสามัญ -->
+                <h2 class="section-title">กลุ่มวิชาสามัญ</h2>
+                <div class="staff-grid" data-department="general">
+                    <div class="staff-card">
+                        <div class="avatar-circle">📚</div>
+                        <h3>อ. สมพร ภาษาไทย</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.โท ภาษาไทย</p>
+                        <p class="subject">วิชาที่สอน: ภาษาไทย, วรรณคดี</p>
+                        <p class="email">somporn.p@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">🌍</div>
+                        <h3>อ. จิราพร ภาษาอังกฤษ</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.โท การสอนภาษาอังกฤษ</p>
+                        <p class="subject">วิชาที่สอน: English, TOEIC</p>
+                        <p class="email">jiraporn.e@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">🔢</div>
+                        <h3>อ. ศิริพร คณิตศาสตร์</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี คณิตศาสตร์</p>
+                        <p class="subject">วิชาที่สอน: คณิตศาสตร์, ฟิสิกส์</p>
+                        <p class="email">siriporn.m@techcollege.ac.th</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="avatar-circle">⚽</div>
+                        <h3>อ. วิชาญ พลศึกษา</h3>
+                        <p class="position">ครูผู้สอน</p>
+                        <p class="education">ป.ตรี พลศึกษา</p>
+                        <p class="subject">วิชาที่สอน: พลศึกษา, กีฬา</p>
+                        <p class="email">wichan.p@techcollege.ac.th</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ส่วนท้ายของเว็บเพจ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>ติดต่อเรา</h3>
+                    <p>📍 123 ถนนเทคโนโลยี ตำบลศึกษา<br>
+                    อำเภอเมือง จังหวัดกรุงเทพฯ 10000</p>
+                    <p>📞 02-XXX-XXXX</p>
+                    <p>📧 info@techcollege.ac.th</p>
+                </div>
+                <div class="footer-section">
+                    <h3>เมนูหลัก</h3>
+                    <ul>
+                        <li><a href="index.html">หน้าหลัก</a></li>
+                        <li><a href="management.html">ผู้บริหาร</a></li>
+                        <li><a href="staff.html">บุคลากร</a></li>
+                        <li><a href="students.html">นักเรียน นักศึกษา</a></li>
+                        <li><a href="programs.html">สาขาวิชา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>ติดตามเรา</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                        <a href="#" class="social-icon">YouTube</a>
+                        <a href="#" class="social-icon">Line</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 วิทยาลัยเทคโนโลยี สงวนลิขสิทธิ์</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
